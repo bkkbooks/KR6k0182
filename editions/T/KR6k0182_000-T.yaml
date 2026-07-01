@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6k0182/t/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 釋門歸敬儀
+  edition:
+    short: t
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1896.xml
+    old_id: T45n1896
+hash: sha256:ab3bf10933ba7e54a584315635a5ddfd8d6821f4f065b7e8849b4fa77349d663

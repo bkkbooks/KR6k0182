@@ -1,0 +1,160 @@
+canonical_identifier: bkk:krp/KR6k0182/v1
+canonical_location: https://kanripo.org/bkk/KR6k0182/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 釋門歸敬儀
+  identifiers:
+    alt_id:
+    - T45n1896
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T45/T45n1896.xml
+    old_id: T45n1896
+  edition:
+    short: bkk
+editions:
+- short: 甲
+  label: 甲
+  source_xml_id: wit1
+- short: 原
+  label: 原
+  source_xml_id: wit2
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6k0182_000.yaml, hash: 'sha256:ab3bf10933ba7e54a584315635a5ddfd8d6821f4f065b7e8849b4fa77349d663'}
+  - {seq: 1, filename: KR6k0182_001.yaml, hash: 'sha256:ae82d50a60d2081113fa06f73f669c769fbb64477053185177f90bf709bd127d'}
+  - {seq: 2, filename: KR6k0182_002.yaml, hash: 'sha256:f049427265ccec385498ab2064f38460739596d77c59747800aeccafe05b6256'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6k0182_001.markers.yaml, hash: 'sha256:0ab6171648a68f80541aa056063d576f859230f0adca9a1bc811d16a331b9cd3'}
+  - {seq: 2, role: markers, filename: assets/KR6k0182_002.markers.yaml, hash: 'sha256:6c03f1bcaff35dad5faecb2195cc9c2ec48e3ccf7ede24dd3c6b35f8e248e361'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 11122
+  label: 釋門歸敬儀上卷
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-1
+    span:
+    - body
+    - 405
+    - 405
+  label: 1 敬本教興篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-2
+    span:
+    - body
+    - 2082
+    - 2082
+  label: 2 濟時護法篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-3
+    span:
+    - body
+    - 5383
+    - 5383
+  label: 3 隨機立教篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-4
+    span:
+    - body
+    - 6174
+    - 6174
+  label: 4 乘心行事篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-5
+    span:
+    - body
+    - 7230
+    - 7230
+  label: 5 寄緣真俗篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-6
+    span:
+    - body
+    - 8613
+    - 8613
+  label: 6 引教徵事篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6k0182_T_001-mulu-7
+    span:
+    - body
+    - 10155
+    - 10155
+  label: 7 約時科節篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0182_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 10300
+  label: 釋門歸敬儀卷下
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0182_T_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 8 威容有儀篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0182_T_002-mulu-2
+    span:
+    - body
+    - 5490
+    - 5490
+  label: 9 功用顯迹篇
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6k0182_T_002-mulu-3
+    span:
+    - body
+    - 10105
+    - 10105
+  label: 10 程器陳迹篇
+  type: mulu
+  level: 1
+hash: sha256:eb75e069a5378a6f959a4e9bd74236c6f5fe921414dac2034b51344bf796b1f9
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
